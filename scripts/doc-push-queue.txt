@@ -1,6 +1,3 @@
-src/tools/components/ToolsSidebar.tsx
-src/tools/tools/AesGcm.tsx
-src/tools/tools/Base64Converter.tsx
 src/tools/tools/Base64Image.tsx
 src/tools/tools/BinaryCodec.tsx
 src/tools/tools/ColorConverter.tsx
