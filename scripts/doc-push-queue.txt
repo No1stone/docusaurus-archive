@@ -1,6 +1,3 @@
-src/tools/tools/ComposeDiff.tsx
-src/tools/tools/ComposeGenerator.tsx
-src/tools/tools/CronParser.tsx
 src/tools/tools/CurlConverter.tsx
 src/tools/tools/DnsRecordGenerator.tsx
 src/tools/tools/DockerCheatsheet.tsx
