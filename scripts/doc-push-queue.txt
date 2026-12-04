@@ -1,6 +1,3 @@
-src/tools/tools/DockerRunToCompose.tsx
-src/tools/tools/FirewallCheatsheet.tsx
-src/tools/tools/GitCheatsheet.tsx
 src/tools/tools/HashGenerator.tsx
 src/tools/tools/HexCodec.tsx
 src/tools/tools/HmacGenerator.tsx
