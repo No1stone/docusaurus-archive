@@ -1,6 +1,3 @@
-src/tools/tools/IpLookup.tsx
-src/tools/tools/JarCommandGenerator.tsx
-src/tools/tools/JsonCsv.tsx
 src/tools/tools/JsonDiff.tsx
 src/tools/tools/JsonFieldMapper.tsx
 src/tools/tools/JsonFormatter.tsx
