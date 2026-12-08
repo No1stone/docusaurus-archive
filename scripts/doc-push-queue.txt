@@ -1,6 +1,3 @@
-src/tools/tools/JsonDiff.tsx
-src/tools/tools/JsonFieldMapper.tsx
-src/tools/tools/JsonFormatter.tsx
 src/tools/tools/JsonGenerator.tsx
 src/tools/tools/JsonKeyFixer.tsx
 src/tools/tools/JsonToml.tsx
