@@ -1,6 +1,3 @@
-src/tools/tools/JsonGenerator.tsx
-src/tools/tools/JsonKeyFixer.tsx
-src/tools/tools/JsonToml.tsx
 src/tools/tools/JsonVisualizer.tsx
 src/tools/tools/JsonXml.tsx
 src/tools/tools/JsonYaml.tsx
