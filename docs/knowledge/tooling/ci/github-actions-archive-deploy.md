@@ -37,12 +37,14 @@ slug: /knowledge/k-github-actions-archive-deploy
 | 단계 이름 | 하는 일 | 워크플로에 적힌 내용 |
 |---|---|---|
 | Checkout | 코드 가져오기 | `actions/checkout@v4` |
-| Setup Node | Node 준비 | `actions/setup-node@v4`, `node-version: 22`, `cache: npm` |
+| Setup Node | Node 준비 | `actions/setup-node@v4`, `node-version: "22.23.4"`, `cache: npm` |
 | Install dependencies | 의존성 설치 | `npm ci` |
 | Build | 사이트 빌드 | `npm run build` |
 | Configure AWS credentials | AWS 자격 증명 | `aws-actions/configure-aws-credentials@v4` |
 | Deploy to S3 | 빌드 결과 업로드 | `aws s3 sync build/ s3://origemite-html/docusaurus-archive/ --delete` |
 | Invalidate CloudFront | CDN 무효화 | `aws cloudfront create-invalidation` |
+
+Node.js 버전은 메이저만 적힌 `22`가 아니라, 워크플로에 고정된 `22.23.4`입니다.
 
 ## 예제·코드
 
