@@ -1,7 +1,7 @@
 ---
 slug: rust-and-ecosystem-maturity
 title: "Rust 그리고 개발 생태계"
-description: "left-pad, event-stream, XZ 사건을 보며 언어의 메모리 안전성과 패키지 공급망의 신뢰를 구분하고, Rust 전환 전에 확인할 기준을 정리합니다."
+description: "left-pad, event-stream, colors와 faker, XZ 사건을 돌아보며 언어의 메모리 안전성과 생태계의 신뢰를 나누어 생각합니다. Spring에서 Rust로 전환할 때 확인하고 싶은 기준을 정리했습니다."
 authors: [wonseok]
 tags: [rust, architecture, security, opensource, ai, spring]
 keywords:
