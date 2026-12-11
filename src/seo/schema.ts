@@ -11,6 +11,15 @@ export function absoluteUrl(siteUrl: string, pathOrUrl: string): string {
   return `${base}${path}`;
 }
 
+/** schema.org about entities. Same cap as blog structured data. */
+export function aboutThings(keywords: readonly string[]): JsonLd[] {
+  return keywords
+    .map((name) => name.trim())
+    .filter((name) => name.length > 0)
+    .slice(0, 10)
+    .map((name) => ({'@type': 'Thing', name}));
+}
+
 export function organizationNode(siteUrl: string, name: string): JsonLd {
   const url = siteUrl.replace(/\/$/, '');
   return {
