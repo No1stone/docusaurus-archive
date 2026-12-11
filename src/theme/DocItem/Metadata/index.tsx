@@ -4,6 +4,7 @@ import useDocusaurusContext from '@docusaurus/useDocusaurusContext';
 import {useDoc} from '@docusaurus/plugin-content-docs/client';
 import OriginalMetadata from '@theme-original/DocItem/Metadata';
 import {
+  aboutThings,
   absoluteUrl,
   organizationNode,
   serializeJsonLd,
@@ -140,6 +141,10 @@ export default function DocItemMetadata(): ReactNode {
 
   if (fm.keywords?.length) {
     structuredData.keywords = fm.keywords;
+    const about = aboutThings(fm.keywords);
+    if (about.length) {
+      structuredData.about = about;
+    }
   }
 
   const scriptId = database
