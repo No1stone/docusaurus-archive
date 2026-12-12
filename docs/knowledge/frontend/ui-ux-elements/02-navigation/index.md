@@ -2,7 +2,7 @@
 id: frontend-ui-navigation
 title: "내비게이션"
 sidebar_label: "내비게이션"
-description: "상단·하단 메뉴, 탭, 브레드크럼, 스텝퍼 등 내비게이션 UI 요소 데모입니다."
+description: "상단, 하단 메뉴, 탭, 브레드크럼, 스텝퍼 등 내비게이션 UI 요소 데모입니다."
 slug: /knowledge/frontend/ui-ux-elements/navigation
 sidebar_position: 0
 keywords:
@@ -15,11 +15,11 @@ keywords:
 
 # 내비게이션
 
-상단·하단 메뉴, 탭, 브레드크럼, 스텝퍼 등 내비게이션 UI 요소 데모입니다.
+상단, 하단 메뉴, 탭, 브레드크럼, 스텝퍼 등 내비게이션 UI 요소 데모입니다.
 
 상위 모음: [UI/UX 요소](/docs/knowledge/frontend/ui-ux-elements)
 
-메뉴·페이지 제목의 이름을 AI 구현 요청에 그대로 쓸 수 있습니다. 괄호 안은 통용 영문명입니다.
+메뉴, 페이지 제목의 이름을 AI 구현 요청에 그대로 쓸 수 있습니다. 괄호 안은 통용 영문명입니다.
 
 ## 데모
 
