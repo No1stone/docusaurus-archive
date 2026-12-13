@@ -19,14 +19,14 @@ keywords:
 
 상위 모음: [UI/UX 요소](/docs/knowledge/frontend/ui-ux-elements)
 
-메뉴·페이지 제목의 이름을 AI 구현 요청에 그대로 쓸 수 있습니다. 괄호 안은 통용 영문명입니다.
+메뉴, 페이지 제목의 이름을 AI 구현 요청에 그대로 쓸 수 있습니다. 괄호 안은 통용 영문명입니다.
 
 ## 데모
 
 | 요소 | 영문 | 해볼 동작 |
 |---|---|---|
 | [프레스 피드백 (Press Feedback)](/docs/knowledge/frontend/ui-ux-elements/press-feedback) | `Press Feedback` | 누르고 뗄 때 시각 피드백을 확인합니다. |
-| [호버·포커스 (Hover & Focus)](/docs/knowledge/frontend/ui-ux-elements/hover-focus) | `Hover & Focus` | 마우스 호버와 키보드 포커스를 비교합니다. |
+| [호버, 포커스 (Hover & Focus)](/docs/knowledge/frontend/ui-ux-elements/hover-focus) | `Hover & Focus` | 마우스 호버와 키보드 포커스를 비교합니다. |
 | [콜랩스 (Collapse)](/docs/knowledge/frontend/ui-ux-elements/collapse) | `Collapse` | 패널을 접고 펴며 높이 변화를 확인합니다. |
 | [리스트 등장 (List Enter)](/docs/knowledge/frontend/ui-ux-elements/list-enter) | `List Enter Animation` | 목록 등장 연출을 재생합니다. prefers-reduced-motion을 존중합니다. |
 | [뷰 전환 (View Transition)](/docs/knowledge/frontend/ui-ux-elements/view-transition) | `View Transition` | 화면 A/B 전환을 확인합니다. |
