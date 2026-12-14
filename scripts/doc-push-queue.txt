@@ -1,16 +1,3 @@
-docs/knowledge/frontend/ui-ux-elements/12-accessibility/color-mode.mdx
-docs/knowledge/frontend/ui-ux-elements/12-accessibility/contrast-status.mdx
-docs/knowledge/frontend/ui-ux-elements/12-accessibility/focus-order.mdx
-docs/knowledge/frontend/ui-ux-elements/12-accessibility/keyboard-nav.mdx
-docs/knowledge/frontend/ui-ux-elements/12-accessibility/landscape.mdx
-docs/knowledge/frontend/ui-ux-elements/12-accessibility/long-i18n.mdx
-docs/knowledge/frontend/ui-ux-elements/12-accessibility/modal-focus-trap.mdx
-docs/knowledge/frontend/ui-ux-elements/12-accessibility/sr-announcement.mdx
-docs/knowledge/frontend/ui-ux-elements/12-accessibility/text-zoom.mdx
-docs/knowledge/frontend/ui-ux-elements/12-accessibility/touch-target.mdx
-docs/knowledge/frontend/hydration.md
-docs/knowledge/frontend/index.md
-docs/knowledge/frontend/tasks/README.md
 docs/knowledge/frontend/tasks/fragments/T01-filter-portal-registry.md
 docs/knowledge/frontend/tasks/fragments/T02-filter-simple-keyword.md
 docs/knowledge/frontend/tasks/fragments/T03-list-table-shell.md
