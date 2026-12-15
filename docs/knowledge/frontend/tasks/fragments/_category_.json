@@ -1,4 +1,9 @@
 {
   "label": "Fragments",
-  "position": 2
+  "position": 2,
+  "link": {
+    "type": "generated-index",
+    "slug": "/knowledge/frontend/tasks/fragments",
+    "description": "예전 CRUD 조각 T01부터 T07"
+  }
 }
