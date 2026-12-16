@@ -8,7 +8,7 @@ title: T02 filter simple keyword
 
 # T02 — 단순 필터 (keyword + status)
 
-> 조각 ID: `T02` · 레지스트리 없는 ops/데모 메뉴
+> 조각 ID: `T02`, 레지스트리 없는 ops/데모 메뉴
 
 ## 적용 조건
 
@@ -30,4 +30,4 @@ title: T02 filter simple keyword
 ## 검수
 
 - [ ] 검색어 입력만으로 API 즉시 호출되지 않음 (조회 클릭 후)
-- [ ] Card 래퍼·라벨 class (`filterFieldLabelClass`) 공지/FAQ 패턴 일치
+- [ ] Card 래퍼, 라벨 class (`filterFieldLabelClass`) 공지/FAQ 패턴 일치
