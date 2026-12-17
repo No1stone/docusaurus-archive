@@ -1,13 +1,3 @@
-docs/knowledge/frontend/tasks/fragments/T04-list-common-code-chip.md
-docs/knowledge/frontend/tasks/fragments/T05-detail-card-sheet.md
-docs/knowledge/frontend/tasks/fragments/T06-crud-mutations-download.md
-docs/knowledge/frontend/tasks/fragments/T07-verify-checklist.md
-docs/knowledge/frontend/tasks/pages/_template.md
-docs/knowledge/frontend/tasks/pages/admin-user-manage.md
-docs/knowledge/frontend/tasks/pages/alarm-message.md
-docs/knowledge/frontend/tasks/pages/device-production.md
-docs/knowledge/frontend/tasks/pages/livestock-info.md
-docs/knowledge/frontend/tasks/pages/weather-lookup.md
 docs/knowledge/frontend/tasks/pipeline/BE-01-dto-specs.md
 docs/knowledge/frontend/tasks/pipeline/BE-02-facade-list.md
 docs/knowledge/frontend/tasks/pipeline/BE-03-controller-list.md
@@ -598,6 +588,8 @@ docs/knowledge/tooling/ci/jenkins.md
 docs/knowledge/tooling/ci/로드밸런스-컨트롤만들기.md
 docs/knowledge/tooling/ci/배포만들기.md
 docs/knowledge/tooling/ci/젠킨스.md
+docs/knowledge/tooling/git/index.md
+docs/knowledge/tooling/git/conventional-commits.md
 docs/knowledge/tooling/git/git-filterrepo.md
 docs/knowledge/tooling/git/subtree.md
 docs/knowledge/tooling/gitea.md
