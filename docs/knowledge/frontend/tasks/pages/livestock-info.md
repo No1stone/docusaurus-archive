@@ -39,12 +39,12 @@ title: livestock info
 |---|---|---|---|---|
 | ○ | △ | △ | ✗ | ✗ |
 
-## 갭 · 개발자 액션
+## 갭, 개발자 액션
 
 | # | 항목 | 액션 | 비고 |
 |---|------|------|------|
 | 1 | Web `createForWeb` / `updateForWeb` / `deactivateByIdsForWeb` | **설계요청** | B01 승격 여부 |
-| 2 | FE FormSheet·mutation | **자체설계후적용** | 대량등록 시트와 통합 여부 결정 |
+| 2 | FE FormSheet, mutation | **자체설계후적용** | 대량등록 시트와 통합 여부 결정 |
 | 3 | 다운로드 | **설계요청** | |
 | 4 | 분석 탭 | ○ | farm-livestock-analysis-bff.md (`be-v1/docs/knowledge/frontend/development/farm-livestock-analysis-bff.md`) |
 | 5 | 오딧 TZ | ○ | [farm-timezone-display-policy.md](../../integration/farm-timezone-display-policy.md) |
@@ -55,4 +55,4 @@ title: livestock info
 
 ## 검수 기록
 
-- [ ] T07 — 필터 공통코드·Chip·목록 createdAt TZ·상세 탭·lifecycle 모달
+- [ ] T07 — 필터 공통코드, Chip, 목록 createdAt TZ, 상세 탭, lifecycle 모달
