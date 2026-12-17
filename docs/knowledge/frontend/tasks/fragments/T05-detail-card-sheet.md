@@ -6,7 +6,7 @@ title: T05 detail card sheet
 > ExampleItem 코드 경로 예: `nutech/fe-v1` (참고용).
 > BE 짝 문서는 아카이브에 없을 수 있어 `be-v1/...` 경로로만 표기합니다.
 
-# T05 — 상세 (Card · FieldGrid · Chip)
+# T05 — 상세 (Card, FieldGrid, Chip)
 
 > 조각 ID: `T05`
 
