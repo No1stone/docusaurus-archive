@@ -36,7 +36,7 @@ title: device production
 |---|---|---|---|---|
 | ○ | ○ | ○ | ○ | ○ |
 
-## 갭 · 개발자 액션
+## 갭, 개발자 액션
 
 | # | 항목 | 액션 |
 |---|------|------|
@@ -54,4 +54,4 @@ be-v1/.../device/controller/web/DeviceProductionWebController.java
 
 ## 검수 기록
 
-- [ ] T07 — 목록·등록·수정·비활성·다운로드 E2E
+- [ ] T07 — 목록, 등록, 수정, 비활성, 다운로드 E2E
