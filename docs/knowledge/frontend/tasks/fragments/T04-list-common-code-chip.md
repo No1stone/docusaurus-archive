@@ -8,11 +8,11 @@ title: T04 list common code chip
 
 # T04 — 목록 공통코드 Chip
 
-> 조각 ID: `T04` · 공통코드 컬럼이 있는 목록
+> 조각 ID: `T04`, 공통코드 컬럼이 있는 목록
 
 ## 규칙
 
-- 테이블 셀에 **raw code 노출 금지** (미등록·UNKNOWN 포함)
+- 테이블 셀에 **raw code 노출 금지** (미등록, UNKNOWN 포함)
 - `*CommonCodeChip` 또는 도메인 Chip + `livestockCodeLabel` / `use*CodeLabels`
 
 ## 구현 체크
@@ -25,7 +25,7 @@ title: T04 list common code chip
 
 - `FarmLivestockCommonCodeChip.tsx`
 - `LivestockInfoManagePage.tsx` 목록 컬럼
-- FE 공통코드 캐시·i18n: [common-code-fe-harness.md](../../integration/common-code-fe-harness.md)
+- FE 공통코드 캐시, i18n: [common-code-fe-harness.md](../../integration/common-code-fe-harness.md)
 
 ## 검수
 
