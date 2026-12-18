@@ -2279,6 +2279,7 @@ const config: Config = {
         },
         {to: '/tools', label: 'Tools', position: 'left'},
         {to: '/blog', label: 'Blog', position: 'left'},
+        {to: '/site', label: 'Site', position: 'left'},
         {
           href: 'https://github.com/No1stone',
           label: 'GitHub',
