@@ -1,4 +1,3 @@
-docs/knowledge/frontend/tasks/pipeline/BE-03-controller-list.md
 docs/knowledge/frontend/tasks/pipeline/BE-04-facade-write.md
 docs/knowledge/frontend/tasks/pipeline/BE-05-controller-write.md
 docs/knowledge/frontend/tasks/pipeline/BE-06-display-map.md
@@ -181,6 +180,7 @@ docs/decisions/플랫폼과 하네스/ADR-0013-no-flyway-as-default.md
 docs/decisions/플랫폼과 하네스/ADR-0014-trace-propagation-w3c-default.md
 docs/experiments/index.md
 docs/harness/index.md
+docs/harness/context/git.md
 docs/harness/context/writing-conventions.md
 docs/harness/harness-engineering.md
 docs/harness/history/2026-11.md
@@ -342,6 +342,7 @@ docs/knowledge/infrastructure/linux/concepts-and-commands/kernel-tracing.md
 docs/knowledge/infrastructure/aws/cost-optimization/index.md
 docs/knowledge/infrastructure/kubernetes/images
 docs/knowledge/infrastructure/kubernetes/index.md
+docs/knowledge/infrastructure/kubernetes/kubectl-reference.md
 docs/knowledge/infrastructure/kubernetes/cluster-management/index.md
 docs/knowledge/infrastructure/kubernetes/cluster-management/images
 docs/knowledge/infrastructure/kubernetes/cluster-management/kubeadm-kubelet-kubectl/kubeadm-kubelet-kubectl.md
