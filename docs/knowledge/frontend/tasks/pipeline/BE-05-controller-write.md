@@ -6,9 +6,9 @@ title: BE 05 controller write
 > ExampleItem 코드 경로 예: `nutech/fe-v1` (참고용).
 > BE 짝 문서는 아카이브에 없을 수 있어 `be-v1/...` 경로로만 표기합니다.
 
-# BE-05 — Controller POST·PUT·DELETE
+# BE-05 — Controller POST, PUT, DELETE
 
-> **선행:** BE-04 · **다음:** FE-07
+> **선행:** BE-04, **다음:** FE-07
 > **레퍼런스:** `DeviceProductionWebController`
 
 ## 이 태스크에서 할 것
