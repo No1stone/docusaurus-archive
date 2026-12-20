@@ -6,9 +6,9 @@ title: BE 04 facade write
 > ExampleItem 코드 경로 예: `nutech/fe-v1` (참고용).
 > BE 짝 문서는 아카이브에 없을 수 있어 `be-v1/...` 경로로만 표기합니다.
 
-# BE-04 — Facade 등록·수정·비활성
+# BE-04 — Facade 등록, 수정, 비활성
 
-> **선행:** BE-01 · **다음:** BE-05
+> **선행:** BE-01, **다음:** BE-05
 > **레퍼런스:** `DeviceProductionFacade` create/update/deactivate
 
 ## 이 태스크에서 할 것
