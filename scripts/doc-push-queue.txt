@@ -1,13 +1,3 @@
-docs/knowledge/frontend/tasks/pipeline/BE-06-display-map.md
-docs/knowledge/frontend/tasks/pipeline/CRUD-IMPLEMENTATION-RUNBOOK.md
-docs/knowledge/frontend/tasks/pipeline/FE-01a-filter-portal.md
-docs/knowledge/frontend/tasks/pipeline/FE-01b-filter-simple.md
-docs/knowledge/frontend/tasks/pipeline/FE-02-api-list.md
-docs/knowledge/frontend/tasks/pipeline/FE-03-hooks-list.md
-docs/knowledge/frontend/tasks/pipeline/FE-04-page-list.md
-docs/knowledge/frontend/tasks/pipeline/FE-05-list-chip.md
-docs/knowledge/frontend/tasks/pipeline/FE-06-detail-audit.md
-docs/knowledge/frontend/tasks/pipeline/FE-06b-audit-jpa.md
 docs/knowledge/frontend/tasks/pipeline/FE-07-form-crud.md
 docs/knowledge/frontend/tasks/pipeline/FE-08-mutations-download.md
 docs/knowledge/frontend/tasks/pipeline/FE-09-id-display-labels.md

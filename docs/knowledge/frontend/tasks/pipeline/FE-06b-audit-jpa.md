@@ -8,12 +8,12 @@ title: FE 06b audit jpa
 
 # FE-06b — JPA 오딧 표시 (공통)
 
-> **선행:** FE-06 (상세 Sheet) · **다음:** FE-07
+> **선행:** FE-06 (상세 Sheet), **다음:** FE-07
 > **관련:** [farm-timezone-display-policy.md](../../integration/farm-timezone-display-policy.md) (포털 농장 TZ)
 
 ## 이 태스크에서 할 것
 
-### 상세·수정 폼
+### 상세, 수정 폼
 
 - [ ] `import { pickJpaAuditFields } from "../../types/jpaAudit"`
 - [ ] `JpaAuditInfoSection` `variant="card"` + `pickJpaAuditFields(row)`
@@ -43,7 +43,7 @@ title: FE 06b audit jpa
 | 일반 admin | `auditTimeZone` 생략 → 브라우저 로컬 |
 | 포털 농장 | `auditTimeZone={readStoredFarmWorkspaceTimezone()}` |
 
-**통계·`stat_local_hour`·분석 차트에는 TZ 변환 금지** (오딧만).
+**통계, `stat_local_hour`, 분석 차트에는 TZ 변환 금지** (오딧만).
 
 ## BE와 역할 분리
 
