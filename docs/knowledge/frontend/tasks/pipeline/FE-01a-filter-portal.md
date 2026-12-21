@@ -8,14 +8,14 @@ title: FE 01a filter portal
 
 # FE-01a — 필터 (포털 레지스트리)
 
-> **선행:** 없음 · **다음:** FE-04 (또는 BE-03과 병렬)
+> **선행:** 없음, **다음:** FE-04 (또는 BE-03과 병렬)
 > **레퍼런스:** `portalMenuFilterRegistry`, `PortalMenuFilterPanel`
 
 ## 이 태스크에서 할 것
 
 - [ ] `PORTAL_MENU_FILTER_REGISTRY` 에 `pageId` 행 추가 (`scopeFields`, `domainFields`, `statusPreset`…)
 - [ ] 페이지 `filter` 슬롯: `PortalMenuFilterPanel`
-- [ ] **상단:** 파트너/농장 스코프 + 공통코드·상태 `Select`
+- [ ] **상단:** 파트너/농장 스코프 + 공통코드, 상태 `Select`
 - [ ] 공통코드: 필터에 필요한 `common_code_type_id` 만 — Page `use*CodeLabels` → `nameMaps` ([common-code-fe-harness](../../integration/common-code-fe-harness.md))
 - [ ] **하단:** `searchTerm` + `FilterSearchButtons`
 - [ ] `usePortalMenuFilter` / `useFarmScopedMenuFilter` — **조회 클릭 시** applied
