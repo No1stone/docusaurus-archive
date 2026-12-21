@@ -8,7 +8,7 @@ title: BE 06 display map
 
 # BE-06 — 표시명 MAP (id → 도메인 이름)
 
-> **선행:** BE-02 · **다음:** BE-03 또는 FE-02
+> **선행:** BE-02, **다음:** BE-03 또는 FE-02
 > **원칙:** `*_id` / UUID 는 **화면에 raw 노출 금지**. Facade에서 **일괄 조회 → Map → DTO 치환** 후 내려준다.
 
 ## 공통 Facade (api-console)
@@ -25,7 +25,7 @@ title: BE 06 display map
 
 - [ ] `searchForWeb` (또는 `findByIdForWeb`) 마지막에 `applyWebListEnrichment(items)` 호출
 - [ ] `applyWebListEnrichment` — **`UserNameFacade` / `FarmNameFacade` / `SensorEuiFacade` 등만** (타 도메인 Service 직접 호출 금지) — console-bff-facade-dependency-rule.md (`be-v1/docs/knowledge/frontend/development/console-bff-facade-dependency-rule.md`)
-- [ ] **오딧:** `userNameFacade.applyAuditorDisplayNames(...)` — createdBy/updatedBy getter·setter
+- [ ] **오딧:** `userNameFacade.applyAuditorDisplayNames(...)` — createdBy/updatedBy getter, setter
 - [ ] **농장:** `farmNameFacade.applyFarmNames(..., Item::getFarmId, Item::setFarmName)`
 - [ ] **센서:** `deviceId` 있으면 `sensorEuiFacade.applySensorEuis(..., Item::getDeviceId, Item::setEui)`
 - [ ] 목록 Page **한 번** 조회 후 id 수집 → Map (N+1 금지)
