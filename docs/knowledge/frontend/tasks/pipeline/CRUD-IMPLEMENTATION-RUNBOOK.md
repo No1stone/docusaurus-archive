@@ -24,11 +24,11 @@ title: CRUD IMPLEMENTATION RUNBOOK
 ```
 
 **검수:** [qa/README.md](./qa/README.md) — 구현 태스크마다 `QA-after-*` **1개 세션**.
-**세션·모델:** [SESSION-DISPATCH.md](./SESSION-DISPATCH.md)
+**세션, 모델:** [SESSION-DISPATCH.md](./SESSION-DISPATCH.md)
 
 ---
 
-## 2. 킥오프 (신규 테이블·메뉴)
+## 2. 킥오프 (신규 테이블, 메뉴)
 
 `domains/_kickoff-template.md` 복사 → `domains/{pageId}.md`
 
@@ -39,9 +39,9 @@ title: CRUD IMPLEMENTATION RUNBOOK
 | Web URL | `/web/device-productions` |
 | 필터 유형 | FE-01a 포털 / FE-01b 단순 |
 | Chip 필요 | Y/N → FE-05 |
-| 공통코드 typeId | 필터·Chip·폼에 쓰는 `common_code_type_id` 목록 (최소 집합) → [common-code-fe-harness](../../integration/common-code-fe-harness.md) |
+| 공통코드 typeId | 필터, Chip, 폼에 쓰는 `common_code_type_id` 목록 (최소 집합) → [common-code-fe-harness](../../integration/common-code-fe-harness.md) |
 | CUD | full / read-only |
-| 조회 특화·하위 연관 | **별도** — 갭 표에만 (파이프라인 스킵 가능) |
+| 조회 특화, 하위 연관 | **별도** — 갭 표에만 (파이프라인 스킵 가능) |
 | 오딧 TZ | 일반 / 농장 포털 |
 | 복제 원본 | DeviceProduction / Livestock / Admin … |
 
@@ -122,13 +122,13 @@ title: CRUD IMPLEMENTATION RUNBOOK
 | [FE-01b](./FE-01b-filter-simple.md) | 단순 필터 |
 | [FE-02](./FE-02-api-list.md) | 목록 Repository + Http Adapter |
 | [FE-03](./FE-03-hooks-list.md) | `List…` 개별 기능 + 화면 연결 훅 |
-| [FE-04](./FE-04-page-list.md) | Layout·Table·Badge |
-| [FE-09](./FE-09-id-display-labels.md) | 목록·상세 **id 숨김·이름 표시** |
+| [FE-04](./FE-04-page-list.md) | Layout, Table, Badge |
+| [FE-09](./FE-09-id-display-labels.md) | 목록, 상세 **id 숨김, 이름 표시** |
 | [FE-05](./FE-05-list-chip.md) | 목록 Chip (공통코드) |
 | [FE-06](./FE-06-detail-audit.md) | Card 상세 본문 |
 | [FE-06b](./FE-06b-audit-jpa.md) | **JpaAuditInfoSection** + TZ |
 | [FE-07](./FE-07-form-crud.md) | FormSheet |
-| [FE-08](./FE-08-mutations-download.md) | Create/Update/Deactivate/Export 기능·훅·(선택) Flow |
+| [FE-08](./FE-08-mutations-download.md) | Create/Update/Deactivate/Export 기능, 훅, (선택) Flow |
 | [FE-10](./FE-10-i18n.md) | **i18n** ko/en |
 | [qa/README.md](./qa/README.md) | **항목별 QA** (`QA-after-*`) |
 | [qa/QA-signoff.md](./qa/QA-signoff.md) | 마감 체크 (선택) |
@@ -159,7 +159,7 @@ domains/{pageId}.md 킥오프 시트 기준.
 
 ---
 
-## 6. 예시 메뉴 (이미 구현·참고용)
+## 6. 예시 메뉴 (이미 구현, 참고용)
 
 | 유형 | pageId | 도메인 시트 |
 |------|--------|-------------|
@@ -174,7 +174,7 @@ domains/{pageId}.md 킥오프 시트 기준.
 ## 7. 완료 정의 (DoD)
 
 - [ ] `domains/{pageId}.md` — 계획한 Impl + **QA-after-* 전부** [x]
-- [ ] [QA-fe-import-check](./qa/QA-fe-import-check.md) — FE 변경 시 **import·build**
+- [ ] [QA-fe-import-check](./qa/QA-fe-import-check.md) — FE 변경 시 **import, build**
 - [ ] [QA-signoff](./qa/QA-signoff.md) (선택)
 - [ ] 갭은 시트 + [console-crud-page-index.md](../../integration/console-crud-page-index.md) 한 줄 (선택)
 
