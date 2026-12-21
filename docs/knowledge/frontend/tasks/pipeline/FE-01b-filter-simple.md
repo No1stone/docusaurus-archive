@@ -8,7 +8,7 @@ title: FE 01b filter simple
 
 # FE-01b — 필터 (단순 keyword)
 
-> **선행:** 없음 · **다음:** FE-04
+> **선행:** 없음, **다음:** FE-04
 > **레퍼런스:** `AlarmMessageManagePage`
 
 ## 이 태스크에서 할 것
@@ -19,4 +19,4 @@ title: FE 01b filter simple
 
 ## 검수
 
-- [ ] Card 래퍼·라벨 class 공지/FAQ 패턴
+- [ ] Card 래퍼, 라벨 class 공지/FAQ 패턴
