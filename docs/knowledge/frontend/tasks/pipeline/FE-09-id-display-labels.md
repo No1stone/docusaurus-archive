@@ -6,9 +6,9 @@ title: FE 09 id display labels
 > ExampleItem 코드 경로 예: `nutech/fe-v1` (참고용).
 > BE 짝 문서는 아카이브에 없을 수 있어 `be-v1/...` 경로로만 표기합니다.
 
-# FE-09 — 목록·상세 id → 표시명 (FE)
+# FE-09 — 목록, 상세 id → 표시명 (FE)
 
-> **선행:** BE-06, FE-04 · **다음:** FE-06
+> **선행:** BE-06, FE-04, **다음:** FE-06
 > **원칙:** BE-06에서 Map 치환된 값을 **그대로 표시**. raw `*_id` 컬럼 노출 금지.
 
 ## BE-06 이후 FE 규칙
@@ -22,7 +22,7 @@ title: FE 09 id display labels
 
 ## 이 태스크에서 할 것
 
-- [ ] 테이블 헤더·셀: **이름/EUI/로그인** 컬럼만 (`farmLivestock.list.farm`, `deviceEui` …)
+- [ ] 테이블 헤더, 셀: **이름/EUI/로그인** 컬럼만 (`farmLivestock.list.farm`, `deviceEui` …)
 - [ ] `mapItemToRow` / 타입에 `farm_name`, `created_by` 등 표시 필드 매핑
 - [ ] 상세 `FieldGrid`: id 대신 enrichment 필드 (`farmName`, `eui`)
 - [ ] 값 없음: `—`
@@ -44,5 +44,5 @@ title: FE 09 id display labels
 
 ## 검수
 
-- [ ] 목록에 숫자 farmId·deviceId 컬럼 없음
+- [ ] 목록에 숫자 farmId, deviceId 컬럼 없음
 - [ ] Network 응답에 `farmName` 있는데 UI가 id 보여주지 않음
