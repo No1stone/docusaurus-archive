@@ -10,22 +10,22 @@ title: README
 
 > **상태:** `active`
 > **구현 런북:** [CRUD-IMPLEMENTATION-RUNBOOK.md](./CRUD-IMPLEMENTATION-RUNBOOK.md) ← **CRUD 나갈 때 여기서 시작**
-> **범위:** 메뉴 공통 **필터·리스트·조회·수정·삭제** 만. 도메인 특화(납품·초대메일·가축 탭 등)는 **본 파이프라인에 없음** → [기본셋 §0](../../integration/console-crud-base-set.md#0-포함--제외-한눈에)
+> **범위:** 메뉴 공통 **필터, 리스트, 조회, 수정, 삭제** 만. 도메인 특화(납품, 초대메일, 가축 탭 등)는 **본 파이프라인에 없음** → [기본셋 §0](../../integration/console-crud-base-set.md#0-포함--제외-한눈에)
 > **원칙:** 세션 1회 = **태스크 문서 1개** + (선택) `domains/{pageId}.md` 진행 체크
-> **디스패치·모델 티어:** [SESSION-DISPATCH.md](./SESSION-DISPATCH.md) — 목적 보고 태스크 1개만 넘기면 작은 모델도 가능
+> **디스패치, 모델 티어:** [SESSION-DISPATCH.md](./SESSION-DISPATCH.md) — 목적 보고 태스크 1개만 넘기면 작은 모델도 가능
 
 ---
 
 ## 빠른 시작
 
-**넓은 요청** («○○ 구현») → 먼저 [SESSION-DISPATCH §0 오케스트레이터](./SESSION-DISPATCH.md#0-오케스트레이터-한-줄-요청--분해만--구현-금지) (분해·모델만) → **새 세션**에서 Impl/QA 1개 실행.
+**넓은 요청** («○○ 구현») → 먼저 [SESSION-DISPATCH §0 오케스트레이터](./SESSION-DISPATCH.md#0-오케스트레이터-한-줄-요청--분해만-구현-금지) (분해, 모델만) → **새 세션**에서 Impl/QA 1개 실행.
 
 1. [런북](./CRUD-IMPLEMENTATION-RUNBOOK.md) §2 킥오프 → `domains/_kickoff-template.md` 복사
 2. 유형 A/B/C/D 선택 → 실행할 태스크 번호 확정
 3. 세션마다 **Impl 1개** 또는 **QA-after 1개** (짝)
-4. `domains/{pageId}.md` Impl·QA `[x]` · 마지막 [QA-signoff](./qa/QA-signoff.md)
+4. `domains/{pageId}.md` Impl, QA `[x]`, 마지막 [QA-signoff](./qa/QA-signoff.md)
 
-## 예시 도메인 시트 (이미 구현·참고)
+## 예시 도메인 시트 (이미 구현, 참고)
 
 | pageId | 시트 |
 |--------|------|
@@ -52,10 +52,10 @@ title: README
 
 | # | 문서 |
 |---|------|
-| FE-01a/b | [FE-01a](./FE-01a-filter-portal.md) · [FE-01b](./FE-01b-filter-simple.md) |
+| FE-01a/b | [FE-01a](./FE-01a-filter-portal.md), [FE-01b](./FE-01b-filter-simple.md) |
 | FE-02 | [FE-02](./FE-02-api-list.md) — 목록 Repository + Http |
 | FE-03 | [FE-03](./FE-03-hooks-list.md) — List 기능 + 화면 연결 훅 |
-| FE-08 | [FE-08](./FE-08-mutations-download.md) — CUD·Export 기능·훅 |
+| FE-08 | [FE-08](./FE-08-mutations-download.md) — CUD, Export 기능, 훅 |
 | FE-10 | [FE-10-i18n.md](./FE-10-i18n.md) |
 
 ### QA (구현 직후 1:1)
@@ -66,7 +66,7 @@ title: README
 
 ---
 
-## UI·기능 분산 (레퍼런스)
+## UI, 기능 분산 (레퍼런스)
 
 | 요소 | 참고 | 태스크 |
 |------|------|--------|
