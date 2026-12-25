@@ -1,6 +1,3 @@
-docs/knowledge/frontend/tasks/pipeline/SESSION-DISPATCH.md
-docs/knowledge/frontend/tasks/pipeline/domains/_kickoff-template.md
-docs/knowledge/frontend/tasks/pipeline/domains/admin-user-manage.md
 docs/knowledge/frontend/tasks/pipeline/domains/device-production.md
 docs/knowledge/frontend/tasks/pipeline/domains/livestock-info.md
 docs/knowledge/frontend/tasks/pipeline/qa/QA-after-BE-02-facade-deps.md

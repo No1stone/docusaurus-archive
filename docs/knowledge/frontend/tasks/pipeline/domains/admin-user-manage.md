@@ -8,7 +8,7 @@ title: admin user manage
 
 # 도메인 시트 — `admin-admin-user-manage`
 
-> **유형 C** 사용자관리 · full CRUD (Table 커스텀)
+> **유형 C** 사용자관리, full CRUD (Table 커스텀)
 
 ## 메타
 
