@@ -8,7 +8,7 @@ title: device production
 
 # 도메인 시트 — `production-device-production`
 
-> **유형 A** 생산관리 · **골드 스탠다드** — 태스크 전부 참고용
+> **유형 A** 생산관리, **골드 스탠다드** — 태스크 전부 참고용
 
 ## 메타
 
@@ -42,7 +42,7 @@ title: device production
 | FE-06b | [FE-06b](../FE-06b-audit-jpa.md) | [x] |
 | FE-07 | [FE-07](../FE-07-form-crud.md) | [x] |
 | FE-08 | [FE-08](../FE-08-mutations-download.md) | [x] |
-| QA-after | [qa/README](../qa/README.md) · [QA-signoff](../qa/QA-signoff.md) | [x] | (구 QA-01) |
+| QA-after | [qa/README](../qa/README.md), [QA-signoff](../qa/QA-signoff.md) | [x] | (구 QA-01) |
 
 ## 파일맵
 
