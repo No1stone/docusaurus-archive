@@ -11,7 +11,7 @@ title: livestock info
 
 # 도메인 시트 — `livestock-livestock-info`
 
-> **유형 B** 포털 + Chip · **1세트** 진행 중 · **조회·탭은 도메인 diff** (별도 유지·수시 UI 변경)
+> **유형 B** 포털 + Chip, **1세트** 진행 중, **조회, 탭은 도메인 diff** (별도 유지, 수시 UI 변경)
 
 ## 메타
 
@@ -24,13 +24,13 @@ title: livestock info
 | 필터 | FE-01a (`livestockFields` in registry) |
 | Chip | FE-05 `FarmLivestockCommonCodeChip` |
 | 오딧 | FE-06 + [farm TZ](../../../integration/farm-timezone-display-policy.md) |
-| diff | 탭·lifecycle·분석 — **1세트 밖** [farm-livestock-portal.md](../../../integration/farm-livestock-portal.md) |
+| diff | 탭, lifecycle, 분석 — **1세트 밖** [farm-livestock-portal.md](../../../integration/farm-livestock-portal.md) |
 
 ## 도메인 diff (별도 — 파이프라인 완료와 무관)
 
 | 항목 | BE | FE | 비고 |
 |------|----|----|------|
-| 탭 상세·조회 UI | lifecycle PUT, analysis GET | `FarmLivestockDetailSheet`, `*Tab` | UI 수시 변경 |
+| 탭 상세, 조회 UI | lifecycle PUT, analysis GET | `FarmLivestockDetailSheet`, `*Tab` | UI 수시 변경 |
 | 분석 BFF | `FarmLivestockAnalysisFacade` | `farmLivestockAnalysis.ts` | analysis-bff (`be-v1/docs/knowledge/frontend/development/farm-livestock-analysis-bff.md`) |
 
 ## 태스크 진행 (1세트만)
