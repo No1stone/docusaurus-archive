@@ -8,11 +8,11 @@ title: QA after BE 02 facade deps
 
 # QA-after-BE-02 — Facade 의존성
 
-> **선행:** [BE-02](../BE-02-facade-list.md) · pageId: ________
+> **선행:** [BE-02](../BE-02-facade-list.md), pageId: ________
 
 - [ ] `{Domain}Facade`에 타 패키지 `*Service` 주입 없음 (자기 도메인 제외)
 - [ ] cross-domain은 `*Facade` / `common/facade/*` 만
 
 규칙: console-bff-facade-dependency-rule.md (`be-v1/docs/knowledge/frontend/development/console-bff-facade-dependency-rule.md`)
 
-**판정:** ☐ 통과 · ☐ 실패
+**판정:** ☐ 통과, ☐ 실패
