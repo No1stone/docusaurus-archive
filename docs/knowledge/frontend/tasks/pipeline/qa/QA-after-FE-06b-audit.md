@@ -15,4 +15,4 @@ title: QA after FE 06b audit
 - [ ] (포털 농장) `auditTimeZone` / 목록 `formatFarmAuditDt` 적용
 - [ ] (일반) TZ prop 없을 때 브라우저 로컬 일시
 
-**판정:** ☐ 통과 · ☐ 실패
+**판정:** ☐ 통과, ☐ 실패
