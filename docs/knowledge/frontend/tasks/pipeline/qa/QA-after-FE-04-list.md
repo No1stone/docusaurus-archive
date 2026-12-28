@@ -10,9 +10,9 @@ title: QA after FE 04 list
 
 > **선행:** [FE-04](../FE-04-page-list.md)
 
-- [ ] 페이징·pageSize 변경 시 page=0
+- [ ] 페이징, pageSize 변경 시 page=0
 - [ ] 상태 Badge — 활성/비활성 문구 (`A`/`D` 없음)
-- [ ] 빈 목록·로딩·`loadFailed` 토스트
+- [ ] 빈 목록, 로딩, `loadFailed` 토스트
 - [ ] 행 클릭 → 상세 state
 
-**판정:** ☐ 통과 · ☐ 실패
+**판정:** ☐ 통과, ☐ 실패
