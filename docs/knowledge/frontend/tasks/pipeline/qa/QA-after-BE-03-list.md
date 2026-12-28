@@ -8,11 +8,11 @@ title: QA after BE 03 list
 
 # QA-after-BE-03 — 목록 API
 
-> **선행:** [BE-03](../BE-03-controller-list.md) · pageId: ________
+> **선행:** [BE-03](../BE-03-controller-list.md), pageId: ________
 
 - [ ] `GET /web/{resource}` 200, `code` 성공
 - [ ] `page`, `size`, `keyword`, `status` 쿼리 반영
 - [ ] 기본 정렬: Long/Integer PK → `id DESC`; 그 외 → `createdAt DESC` (list-sort-default (`be-v1/docs/knowledge/frontend/development/console-web-bff-list-sort-default.md`))
 - [ ] Swagger `Web` summary 존재
 
-**판정:** ☐ 통과 · ☐ 실패(→ BE-03 수정 세션)
+**판정:** ☐ 통과, ☐ 실패(→ BE-03 수정 세션)
