@@ -14,4 +14,4 @@ title: QA after FE 01 filter
 - [ ] 초기화 baseline 복원
 - [ ] (FE-01a) siteCode별 스코프 필드 노출 맞음
 
-**판정:** ☐ 통과 · ☐ 실패
+**판정:** ☐ 통과, ☐ 실패
