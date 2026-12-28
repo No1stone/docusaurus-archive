@@ -8,10 +8,10 @@ title: QA after BE 05 write
 
 # QA-after-BE-05 — CUD API
 
-> **선행:** [BE-05](../BE-05-controller-write.md) · pageId: ________
+> **선행:** [BE-05](../BE-05-controller-write.md), pageId: ________
 
 - [ ] POST 등록 → 목록에 행 추가
 - [ ] PUT 수정 반영
 - [ ] DELETE 비활성 → status D (물리 삭제 아님)
 
-**판정:** ☐ 통과 · ☐ 실패
+**판정:** ☐ 통과, ☐ 실패
