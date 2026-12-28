@@ -14,4 +14,4 @@ title: QA after FE 09 labels
 - [ ] `farmName`, `eui`, `createdBy` 표시명 컬럼 있음
 - [ ] 상세 FieldGrid에도 id raw 미노출
 
-**판정:** ☐ 통과 · ☐ 실패
+**판정:** ☐ 통과, ☐ 실패
