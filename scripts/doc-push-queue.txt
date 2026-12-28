@@ -1,13 +1,3 @@
-docs/knowledge/frontend/tasks/pipeline/qa/QA-after-BE-03-list.md
-docs/knowledge/frontend/tasks/pipeline/qa/QA-after-BE-05-write.md
-docs/knowledge/frontend/tasks/pipeline/qa/QA-after-BE-06-map.md
-docs/knowledge/frontend/tasks/pipeline/qa/QA-after-FE-01-filter.md
-docs/knowledge/frontend/tasks/pipeline/qa/QA-after-FE-04-list.md
-docs/knowledge/frontend/tasks/pipeline/qa/QA-after-FE-05-chip.md
-docs/knowledge/frontend/tasks/pipeline/qa/QA-after-FE-06b-audit.md
-docs/knowledge/frontend/tasks/pipeline/qa/QA-after-FE-08-crud.md
-docs/knowledge/frontend/tasks/pipeline/qa/QA-after-FE-09-labels.md
-docs/knowledge/frontend/tasks/pipeline/qa/QA-after-FE-10-i18n.md
 docs/knowledge/frontend/tasks/pipeline/qa/QA-fe-import-check.md
 docs/knowledge/frontend/tasks/pipeline/qa/QA-signoff.md
 docs/knowledge/frontend/tasks/pipeline/qa/README.md
