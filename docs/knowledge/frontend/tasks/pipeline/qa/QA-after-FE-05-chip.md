@@ -8,10 +8,10 @@ title: QA after FE 05 chip
 
 # QA-after-FE-05 — 목록 Chip
 
-> **선행:** [FE-05](../FE-05-list-chip.md) · Chip 메뉴만
+> **선행:** [FE-05](../FE-05-list-chip.md), Chip 메뉴만
 
 - [ ] raw 공통코드 미노출
 - [ ] UNKNOWN → i18n 라벨 (예: 미등록)
 - [ ] ko/en 표시
 
-**판정:** ☐ 통과 · ☐ 실패
+**판정:** ☐ 통과, ☐ 실패
