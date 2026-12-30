@@ -30,7 +30,7 @@ title: README
 
 ## FE import (마지막 검수)
 
-구현·QA-after 통과 후 **반드시** [QA-fe-import-check](./QA-fe-import-check.md) — 변경 `ts/tsx` import + `npm run build:console` (또는 해당 site build).
+구현, QA-after 통과 후 **반드시** [QA-fe-import-check](./QA-fe-import-check.md) — 변경 `ts/tsx` import + `npm run build:console` (또는 해당 site build).
 
 ## 세션 프롬프트
 
