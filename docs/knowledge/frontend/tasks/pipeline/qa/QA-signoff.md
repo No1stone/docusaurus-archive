@@ -16,4 +16,4 @@ title: QA signoff
 - [ ] domains 시트 — 계획한 QA-after-* 전부 [x]
 - [ ] 갭 있으면 [console-crud-page-index](../../../integration/console-crud-page-index.md) 기록
 
-**판정:** ☐ 메뉴 CRUD 1차 완료 · ☐ 보류
+**판정:** ☐ 메뉴 CRUD 1차 완료, ☐ 보류
