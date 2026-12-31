@@ -1,5 +1,3 @@
-docs/knowledge/frontend/architecture/demo-vs-wired.md
-docs/knowledge/frontend/architecture/management-filter-kit.md
 docs/knowledge/frontend/conventions/CodeConventions.md
 docs/knowledge/frontend/conventions/UIConventions.md
 docs/knowledge/frontend/conventions/VibeCodingPrompts.md
@@ -305,6 +303,7 @@ docs/knowledge/infrastructure/linux/concepts-and-commands/kernel-tracing.md
 docs/knowledge/infrastructure/aws/cost-optimization/index.md
 docs/knowledge/infrastructure/kubernetes/images
 docs/knowledge/infrastructure/kubernetes/index.md
+docs/knowledge/infrastructure/kubernetes/resource-kinds.md
 docs/knowledge/infrastructure/kubernetes/kubectl-reference.md
 docs/knowledge/infrastructure/kubernetes/cluster-management/index.md
 docs/knowledge/infrastructure/kubernetes/cluster-management/images
@@ -322,6 +321,7 @@ docs/knowledge/infrastructure/kubernetes/cluster-management/scheduling/manual-sc
 docs/knowledge/infrastructure/kubernetes/cluster-management/scheduling/taints-and-tolerations.md
 docs/knowledge/infrastructure/kubernetes/cluster-management/scheduling/nodeselector.md
 docs/knowledge/infrastructure/kubernetes/cluster-management/scheduling/node-affinity.md
+docs/knowledge/infrastructure/kubernetes/cluster-management/scheduling/resource-units.md
 docs/knowledge/infrastructure/kubernetes/cluster-management/scheduling/resource-requests-and-limits.md
 docs/knowledge/infrastructure/kubernetes/cluster-management/scheduling/static-pod.md
 docs/knowledge/infrastructure/kubernetes/cluster-management/scheduling/priority-class.md

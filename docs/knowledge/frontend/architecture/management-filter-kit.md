@@ -12,7 +12,7 @@ description: ManagementPageLayout filter 슬롯 공통 molecule. 표준 UI와 ex
 ## 위치
 
 `ManagementPageLayout`의 **`filter` 슬롯**에 넣는 공통 조각입니다.
-표준 UI는 공지사항·FAQ 관리(`NoticeSearchForm`, `FaqSearchForm`)와 동일합니다.
+표준 UI는 공지사항, FAQ 관리(`NoticeSearchForm`, `FaqSearchForm`)와 동일합니다.
 
 ExampleItem 구현 경로: `nutech/fe-v1/src/components/molecules/filters/`
 
@@ -23,7 +23,7 @@ ExampleItem 구현 경로: `nutech/fe-v1/src/components/molecules/filters/`
 3. 도메인 `*SearchForm`은 필드 조합과 스토어 `setFilters`만 담당합니다.
 4. 목록은 이중 Card 없이 `ManagementTableShell`만 둡니다.
 
-## 표준 UI (공지·FAQ)
+## 표준 UI (공지, FAQ)
 
 | 요소 | 규칙 |
 |------|------|
@@ -31,7 +31,7 @@ ExampleItem 구현 경로: `nutech/fe-v1/src/components/molecules/filters/`
 | 한 줄 | `flex items-end gap-3` (필요 시 wrap) |
 | 라벨 | `text-sm text-muted-foreground` (검색어, 상태 등) |
 | 입력 | `Input` `h-8`, `SelectTrigger` `size="sm"` |
-| 버튼 | `FilterSearchButtons` (검색·초기화, 아이콘) |
+| 버튼 | `FilterSearchButtons` (검색, 초기화, 아이콘) |
 
 데모와 `ManagementPageLayout` 페이지는 **`ManagementFilterPanel`** + **`FilterKeywordField`**로 위 패턴을 맞춥니다.
 
@@ -43,8 +43,8 @@ ExampleItem 구현 경로: `nutech/fe-v1/src/components/molecules/filters/`
 | `filterFieldLabelClass` | Select 등 추가 필드 라벨 class |
 | `FilterKeywordField` | 검색어 Input (단일 키워드) |
 | `FilterDateField` | 단일 날짜 (`YYYY-MM-DD`) |
-| `FilterDateRangeField` | 시작일·종료일 (기본 최대 3개월) |
-| `FilterSearchButtons` | 검색·초기화 (`FilterSearchButtons.tsx`) |
+| `FilterDateRangeField` | 시작일, 종료일 (기본 최대 3개월) |
+| `FilterSearchButtons` | 검색, 초기화 (`FilterSearchButtons.tsx`) |
 
 ## 도입 순서
 
@@ -54,7 +54,7 @@ ExampleItem 구현 경로: `nutech/fe-v1/src/components/molecules/filters/`
 
 ## API 연동 SearchForm
 
-`NoticeSearchForm` / `FaqSearchForm`은 스토어·스키마가 있어 그대로 두고, 신규 API 폼도 동일 클래스만 맞춥니다.
+`NoticeSearchForm` / `FaqSearchForm`은 스토어, 스키마가 있어 그대로 두고, 신규 API 폼도 동일 클래스만 맞춥니다.
 날짜가 필요하면 `FilterDateRangeField`를 패널 안에 추가합니다.
 
 ## 관련
