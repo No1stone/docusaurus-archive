@@ -6,13 +6,13 @@ title: CodeConventions
 > ExampleItem 코드 경로 예: `nutech/fe-v1` (참고용).
 > BE 짝 문서는 아카이브에 없을 수 있어 `be-v1/...` 경로로만 표기합니다.
 
-# 코드 규칙 역추출 (네이밍 · 구조)
+# 코드 규칙 역추출 (네이밍, 구조)
 
 아래는 ExampleItem 코드베이스에서 **역으로 추출한 관찰**입니다.
 네이밍 참고로만 씁니다.
 
-**신규 채택:** [application-structure](/docs/knowledge/frontend/architecture/application-structure)(경량 헥사·FE 네이밍), [folder-structure](/docs/knowledge/frontend/folder-structure), [state-ownership-model](/docs/knowledge/frontend/state/state-ownership-model).
-관찰된 `api/`·`hooks/` 일체형과 §3.6 API→Store는 **Legacy**입니다.
+**신규 채택:** [application-structure](/docs/knowledge/frontend/architecture/application-structure)(경량 헥사, FE 네이밍), [folder-structure](/docs/knowledge/frontend/folder-structure), [state-ownership-model](/docs/knowledge/frontend/state/state-ownership-model).
+관찰된 `api/`, `hooks/` 일체형과 §3.6 API→Store는 **Legacy**입니다.
 
 ---
 
@@ -153,12 +153,12 @@ src/
 ### 3.6 Legacy — 목록 진입 관찰 (신규 금지)
 
 > **이력.** ExampleItem 일부 화면에 있던 패턴입니다.
-> **신규 구현에 필수·권장으로 쓰지 않습니다.**
+> **신규 구현에 필수, 권장으로 쓰지 않습니다.**
 > 서버 목록은 캐시 SoT입니다. Store 복사는 [state-ownership-model](/docs/knowledge/frontend/state/state-ownership-model) 위반입니다.
 
 관찰된 옛 순서(요약):
 
-1. 마운트 시 ref(`skipFilterEffect`)·`setTimeout`·`isFiltersInitialized`로 첫 fetch 타이밍 조절
+1. 마운트 시 ref(`skipFilterEffect`), `setTimeout`, `isFiltersInitialized`로 첫 fetch 타이밍 조절
 2. 복잡한 `enabled` 조건
 3. `useEffect`로 쿼리 `data` → `setXxx` Store 복사
 
@@ -181,4 +181,4 @@ lazy `RouteTemplate` 등록 자체는 라우팅 계약으로 유지해도 됩니
 | organisms | `{Domain}Table`, `{Domain}RegisterSheet`, `{Domain}DetailSheet`, `{Domain}EditSheet`, `{Domain}*Modal` |
 | pages | `{Domain}ManagePage` 또는 `{기능}Page` |
 
-이 문서는 “코드 규칙을 역으로 추출”한 네이밍·구조 정리본입니다. 필요하면 팀에서 예외나 추가 규칙을 보완해 사용하면 됩니다.
+이 문서는 “코드 규칙을 역으로 추출”한 네이밍, 구조 정리본입니다. 필요하면 팀에서 예외나 추가 규칙을 보완해 사용하면 됩니다.
