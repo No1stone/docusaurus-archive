@@ -1,5 +1,3 @@
-docs/knowledge/frontend/conventions/CodeConventions.md
-docs/knowledge/frontend/conventions/UIConventions.md
 docs/knowledge/frontend/conventions/VibeCodingPrompts.md
 docs/knowledge/frontend/conventions/index.md
 docs/knowledge/frontend/design/loading-action-ux.md

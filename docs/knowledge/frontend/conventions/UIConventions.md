@@ -6,7 +6,7 @@ title: UIConventions
 > ExampleItem 코드 경로 예: `nutech/fe-v1` (참고용).
 > BE 짝 문서는 아카이브에 없을 수 있어 `be-v1/...` 경로로만 표기합니다.
 
-# UI 규칙 역추출 (디자인·컴포넌트)
+# UI 규칙 역추출 (디자인, 컴포넌트)
 
 코드베이스에서 **실제로 쓰이는** UI/스타일 규칙을 역으로 정리한 문서입니다.
 바이브코딩 시 이 문서(`docs/knowledge/frontend/conventions/UIConventions.md`)를 참고하라고 하면 됩니다.
@@ -32,7 +32,7 @@ title: UIConventions
 - **Tailwind 사용**: `bg-primary`, `text-muted-foreground`, `border-border`, `bg-destructive` 등 시맨틱 클래스 사용.
 - **직접 hex 남발 금지**: 새 색은 가능하면 토큰 추가 후 `@theme` 에 매핑.
 
-### 1.2 간격·타이포
+### 1.2 간격, 타이포
 
 - `--radius`: 0.625rem (기본 라운드)
 - `--radius-sm/md/lg/xl`: radius 기준으로 계산
@@ -58,7 +58,7 @@ title: UIConventions
 - **관례**:
   - 메인 액션: `variant="default"`
   - 취소/보조: `variant="outline"`
-  - 테이블 행 액션·아이콘만: `variant="ghost"` + `size="sm"` 또는 `size="icon"`
+  - 테이블 행 액션, 아이콘만: `variant="ghost"` + `size="sm"` 또는 `size="icon"`
   - 삭제: `variant="destructive"` 또는 `variant="outline"` + `className="... text-destructive"`
 
 ### 2.2 Card
@@ -67,7 +67,7 @@ title: UIConventions
 - **CardHeader**: `CardTitle`, `CardDescription`, `CardAction`(우측 액션) 가능
 - **스타일**: `rounded-xl border`, `bg-card`, `text-card-foreground`
 - **용도**: 검색 폼 감싸기(`Card` > `CardContent className="p-4"`), 테이블 감싸기(`CardContent className="p-0"`)
-- **데모·상세·목록 부가 블록**: 소제목(`CardTitle` 또는 `h4` + `font-medium`) 아래에 읽기 전용 필드·요약 데이터를 넣을 때는 **섹션마다 Card로 묶는 것을 기본**으로 한다. `JpaAuditInfoSection` 의 `variant="card"` (`rounded-lg border bg-muted/30 p-4`) 과 같은 틀을 맞추면 슬라이드·페이지 간 시각 일관성이 좋다. 자세한 규칙: `docs/knowledge/frontend/architecture/ui-composition-rules.md` 의 「소제목 + 데이터 블록」 절 참고.
+- **데모, 상세, 목록 부가 블록**: 소제목(`CardTitle` 또는 `h4` + `font-medium`) 아래에 읽기 전용 필드, 요약 데이터를 넣을 때는 **섹션마다 Card로 묶는 것을 기본**으로 한다. `JpaAuditInfoSection` 의 `variant="card"` (`rounded-lg border bg-muted/30 p-4`) 과 같은 틀을 맞추면 슬라이드, 페이지 간 시각 일관성이 좋다. 자세한 규칙: `docs/knowledge/frontend/architecture/ui-composition-rules.md` 의 「소제목 + 데이터 블록」 절 참고.
 
 ### 2.3 Sheet (측면 패널)
 
@@ -111,7 +111,7 @@ title: UIConventions
 - **전역**: `App` 에 `<Toaster richColors closeButton position="top-right" />` 있음.
 - 짧은 연속 동일 성공 토스트는 피합니다. 자세한 규칙은 [loading-action-ux](/docs/knowledge/frontend/design/loading-action-ux).
 
-### 2.9b Pending 버튼·Skeleton·재조회
+### 2.9b Pending 버튼, Skeleton, 재조회
 
 - **PendingButton**: `src/components/molecules/PendingButton.tsx`. mutation `isPending`과 연결, `aria-busy`, 크기 유지.
 - **AppSlidingPanel**: `savePending`으로 저장 버튼 pending.
@@ -126,7 +126,7 @@ title: UIConventions
 
 ---
 
-## 3. 레이아웃·간격 관례
+## 3. 레이아웃, 간격 관례
 
 - **페이지 본문**: `space-y-6` 로 섹션 간격 (예: TablePageTemplate).
 - **폼 그리드**: `grid`, `gap-4` 등으로 라벨-필드 정렬.
@@ -135,7 +135,7 @@ title: UIConventions
 
 ---
 
-## 4. 금지·자제 사항 (역추출 기준)
+## 4. 금지, 자제 사항 (역추출 기준)
 
 - **인라인 스타일**: `style={{}}` 보다 Tailwind + `cn()` 조합 유지.
 - **색상**: `#hex` 직접 대신 `bg-primary`, `text-destructive`, `border-border` 등 시맨틱 사용.
