@@ -8,7 +8,7 @@ title: VibeCodingPrompts
 
 # 바이브코딩용 프롬프트 (규칙 적용)
 
-AI에게 작업을 맡길 때 **먼저 프로젝트 규칙을 적용하라고** 안내하면, 네이밍·구조·UI가 기존 코드와 맞습니다.
+AI에게 작업을 맡길 때 **먼저 프로젝트 규칙을 적용하라고** 안내하면, 네이밍, 구조, UI가 기존 코드와 맞습니다.
 아래는 아카이브 Frontend conventions를 전제로 한 **추천 프롬프트** 예시입니다.
 옛 `src/guidelines` 경로는 쓰지 않습니다.
 
@@ -37,7 +37,7 @@ application-structure(경량 헥사) + conventions 따라줘. Legacy §3.6·api 
 
 한 세트 진입:
 
-- FE: `docs/knowledge/frontend/integration/console-management-crud-set.md` (복사용 프롬프트·교체 항목 포함)
+- FE: `docs/knowledge/frontend/integration/console-management-crud-set.md` (복사용 프롬프트, 교체 항목 포함)
 - Profile: `docs/harness/profiles/cms-backoffice-fe.md`
 - BE: 대상 계약 (예: `be-v1/.../console-web-bff-management-crud-set.md`)
 - 레퍼런스: `DeviceProduction` (가이드. download 이슈는 fe-v1-findings)
@@ -82,7 +82,7 @@ ExampleItem api/hooks 경로·A/D·DELETE·size 100·i18n은 교체 가능한 �
 
 ---
 
-## 3. 새 시트/모달 (등록·수정·상세)
+## 3. 새 시트/모달 (등록, 수정, 상세)
 
 ```
 [도메인] 등록(또는 수정/상세) 시트 하나 추가해줘.
@@ -94,7 +94,7 @@ ExampleItem api/hooks 경로·A/D·DELETE·size 100·i18n은 교체 가능한 �
 
 ---
 
-## 4. UI만 고치기 (스타일·컴포넌트)
+## 4. UI만 고치기 (스타일, 컴포넌트)
 
 ```
 [화면/컴포넌트 이름] 의 [어떤 부분] 을 [어떻게] 바꿔줘.
@@ -118,7 +118,7 @@ ExampleItem api/hooks 경로·A/D·DELETE·size 100·i18n은 교체 가능한 �
 
 ---
 
-## 6. 버그 수정·기능 수정 (규칙 유지)
+## 6. 버그 수정, 기능 수정 (규칙 유지)
 
 ```
 [버그 설명 또는 수정할 기능].
@@ -151,4 +151,4 @@ ExampleItem api/hooks 경로·A/D·DELETE·size 100·i18n은 교체 가능한 �
 | UI/스타일만 | 시맨틱 토큰 + ui 컴포넌트 + variant, 인라인/hex 자제 |
 | 리팩터링 | “두 문서 규칙에 맞게 리팩터링해줘” |
 
-바이브코딩할 때 **규칙 md 두 개를 먼저 참고하라고** 명시하고, 위 프롬프트를 조합해서 쓰면 UI·코드 규칙이 잘 적용됩니다.
+바이브코딩할 때 **규칙 md 두 개를 먼저 참고하라고** 명시하고, 위 프롬프트를 조합해서 쓰면 UI, 코드 규칙이 잘 적용됩니다.
